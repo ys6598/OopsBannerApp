@@ -1,60 +1,21 @@
 public class OopsBannerApp {
-
-    // Helper method: returns a single banner line for character 'O'
-    static String buildO(int row) {
-        String[] oPattern = {
-            "  *****  ",
-            " *     * ",
-            "*       *",
-            "*       *",
-            "*       *",
-            " *     * ",
-            "  *****  "
-        };
-        return oPattern[row];
-    }
-
-    // Helper method: returns a single banner line for character 'P'
-    static String buildP(int row) {
-        String[] pPattern = {
-            "  *****  ",
-            " *     * ",
-            "*       *",
-            "*       *",
-            "*        ",
-            " *       ",
-            "  *****  "
-        };
-        return pPattern[row];
-    }
-
-    // Helper method: returns a single banner line for character 'S'
-    static String buildS(int row) {
-        String[] sPattern = {
-            "*******  ",
-            "*      * ",
-            "*      * ",
-            "*******  ",
-            "*        ",
-            "*        ",
-            "*        "
-        };
-        return sPattern[row];
-    }
-
+    // Main method to run the banner display
     public static void main(String[] args) {
-        // Declare and initialize banner by invoking helper methods per row
-        String[] banner = {
-            String.join(" ", buildO(0), buildP(0), buildS(0)),
-            String.join(" ", buildO(1), buildP(1), buildS(1)),
-            String.join(" ", buildO(2), buildP(2), buildS(2)),
-            String.join(" ", buildO(3), buildP(3), buildS(3)),
-            String.join(" ", buildO(4), buildP(4), buildS(4)),
-            String.join(" ", buildO(5), buildP(5), buildS(5)),
-            String.join(" ", buildO(6), buildP(6), buildS(6))
+        // Define String Array variable to hold the OOPS banner lines
+        // Each line represents a row in the banner for the letters O, O, P, S
+        String[] lines = {
+            String.join(" ", " ***  ", " ***  ", "*****  ", " **** "),
+            String.join(" ", "*   * ", "*   * ", "*    * ", "*      "),
+            String.join(" ", "*   * ", "*   * ", "*    * ", "*      "),
+            String.join(" ", "*   * ", "*   * ", "*****  ", " ****  "),
+            String.join(" ", "*   * ", "*   * ", "*      ", "     * "),
+            String.join(" ", "*   * ", "*   * ", "*      ", "*    * "),
+            String.join(" ", " ***  ", " ***  ", "*      ", " ****  ")
         };
-        // Use enhanced for loop to print each line
-        for (String line : banner) {
+
+        // Use a loop to print each line of the banner to create the
+        // visual effect for the message "OOPS"
+        for (String line : lines) {
             System.out.println(line);
         }
     }
